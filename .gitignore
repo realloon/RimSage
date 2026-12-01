@@ -1,5 +1,2 @@
-.DS_Store
-.bench/
-
 node_modules/
 dist/
