@@ -20,8 +20,7 @@
     "import:csharp": "bun src/scripts/import-csharp.ts",
     "index:defs": "bun src/scripts/index-defs.ts",
     "index:csharp": "bun src/scripts/index-csharp.ts",
-    "build": "bun run index:defs && bun run index:csharp",
-    "type-check": "tsc"
+    "build": "bun run index:defs && bun run index:csharp"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "^2.4.0",
